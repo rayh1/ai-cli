@@ -1,0 +1,5 @@
+# Check out with LF everywhere, whatever core.autocrlf says: the shell and Python scripts are
+# copied into the image, and a CRLF shebang ("bash\r") stops the container from starting.
+* text=auto eol=lf
+# Windows launchers stay CRLF: cmd.exe can misparse batch files with LF endings.
+*.cmd text eol=crlf
