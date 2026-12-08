@@ -52,6 +52,8 @@ This allows you to run `claude`, `codex`, `copilot`, and other commands from **a
 docker compose build
 ```
 
+`docker compose` commands now work even when `HOST_PWD` is not set; the bind mount defaults to this repository root (`.`).
+
 ### 4) Sign in once per CLI
 
 **Claude:**
